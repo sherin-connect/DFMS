@@ -1,0 +1,8 @@
+opencv-python
+dlib-bin
+imutils
+numpy
+scipy
+playsound==1.2.2
+argparse
+pyttsx3
